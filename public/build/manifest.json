@@ -1,0 +1,56 @@
+{
+  "_index-DaXwWLPk.js": {
+    "file": "assets/index-DaXwWLPk.js",
+    "name": "index"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-CGyyhsGp.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/tabler.css": {
+    "file": "assets/tabler-BF9wulHs.css",
+    "src": "resources/css/tabler.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Bf4POITK.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/barcode/keluar.js": {
+    "file": "assets/keluar-D-ldlsa2.js",
+    "name": "keluar",
+    "src": "resources/js/barcode/keluar.js",
+    "isEntry": true,
+    "imports": [
+      "_index-DaXwWLPk.js"
+    ]
+  },
+  "resources/js/barcode/masuk.js": {
+    "file": "assets/masuk-D1MqT92I.js",
+    "name": "masuk",
+    "src": "resources/js/barcode/masuk.js",
+    "isEntry": true,
+    "imports": [
+      "_index-DaXwWLPk.js"
+    ]
+  },
+  "resources/sounds/in/after-scan.mp3": {
+    "file": "assets/after-scan-DgXaj-Tj.mp3",
+    "src": "resources/sounds/in/after-scan.mp3"
+  },
+  "resources/sounds/in/ready.mp3": {
+    "file": "assets/ready-QyMr1sZV.mp3",
+    "src": "resources/sounds/in/ready.mp3"
+  },
+  "resources/sounds/out/after-scan.mp3": {
+    "file": "assets/after-scan-BumoXLA9.mp3",
+    "src": "resources/sounds/out/after-scan.mp3"
+  },
+  "resources/sounds/out/ready.mp3": {
+    "file": "assets/ready-QyMr1sZV.mp3",
+    "src": "resources/sounds/in/ready.mp3"
+  }
+}
